@@ -1,0 +1,5 @@
+Hello PwSkills - we are in github first session:
+
+learning concept like:
+-repo
+-comit/ PR / Push / Pull / Fetch
